@@ -1,0 +1,14 @@
+langchain
+langchain-community
+langchain-groq
+langgraph
+
+faiss-cpu
+
+pypdf
+
+python-dotenv
+
+streamlit
+
+tiktoken
